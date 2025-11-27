@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.7.29">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Printing Text in Color in Markdown / Quarto</title>
+<style>
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+width: 0.8em;
+margin: 0 0.8em 0.2em -1em;  vertical-align: middle;
+}
+.display.math{display: block; text-align: center; margin: 0.5rem auto;}
+
+html { -webkit-text-size-adjust: 100%; }
+pre > code.sourceCode { white-space: pre; position: relative; }
+pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span:empty { height: 1.2em; }
+.sourceCode { overflow: visible; }
+code.sourceCode > span { color: inherit; text-decoration: inherit; }
+div.sourceCode { margin: 1em 0; }
+pre.sourceCode { margin: 0; }
+@media screen {
+div.sourceCode { overflow: auto; }
+}
+@media print {
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span { text-indent: -5em; padding-left: 5em; }
+}
+pre.numberSource code
+{ counter-reset: source-line 0; }
+pre.numberSource code > span
+{ position: relative; left: -4em; counter-increment: source-line; }
+pre.numberSource code > span > a:first-child::before
+{ content: counter(source-line);
+position: relative; left: -1em; text-align: right; vertical-align: baseline;
+border: none; display: inline-block;
+-webkit-touch-callout: none; -webkit-user-select: none;
+-khtml-user-select: none; -moz-user-select: none;
+-ms-user-select: none; user-select: none;
+padding: 0 4px; width: 4em;
+}
+pre.numberSource { margin-left: 3em; padding-left: 4px; }
+div.sourceCode
+{ }
+@media screen {
+pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
+}
+</style>
+
+
+
+
+<style type="text/css">body {
+background-color: #fff;
+margin: 1em auto;
+max-width: 700px;
+overflow: visible;
+padding-left: 2em;
+padding-right: 2em;
+font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+font-size: 14px;
+line-height: 1.35;
+}
+table {
+margin: 1em auto;
+border-width: 1px;
+border-color: #DDDDDD;
+border-style: outset;
+border-collapse: collapse;
+}
+table th {
+border-width: 2px;
+padding: 5px;
+border-style: inset;
+}
+table td {
+border-width: 1px;
+border-style: inset;
+line-height: 18px;
+padding: 5px 5px;
+}
+table, table th, table td {
+border-left-style: none;
+border-right-style: none;
+}
+table thead, table tr.even {
+background-color: #f7f7f7;
+}
+p {
+margin: 0.5em 0;
+}
+blockquote {
+background-color: #f6f6f6;
+padding: 0.25em 0.75em;
+}
+hr {
+border-style: solid;
+border: none;
+border-top: 1px solid #777;
+margin: 28px 0;
+}
+dl {
+margin-left: 0;
+}
+dl dd {
+margin-bottom: 13px;
+margin-left: 13px;
+}
+dl dt {
+font-weight: bold;
+}
+ul {
+margin-top: 0;
+}
+ul li {
+list-style: circle outside;
+}
+ul ul {
+margin-bottom: 0;
+}
+pre, code {
+background-color: #f7f7f7;
+border-radius: 3px;
+color: #333;
+white-space: pre-wrap; 
+}
+pre {
+border-radius: 3px;
+margin: 5px 0px 10px 0px;
+padding: 10px;
+}
+pre:not([class]) {
+background-color: #f7f7f7;
+}
+code {
+font-family: Consolas, Monaco, 'Courier New', monospace;
+font-size: 85%;
+}
+p > code, li > code {
+padding: 2px 0px;
+}
+div.figure {
+text-align: center;
+}
+img {
+background-color: #FFFFFF;
+padding: 2px;
+border: 1px solid #DDDDDD;
+border-radius: 3px;
+border: 1px solid #CCCCCC;
+margin: 0 5px;
+}
+h1 {
+margin-top: 0;
+font-size: 35px;
+line-height: 40px;
+}
+h2 {
+border-bottom: 4px solid #f7f7f7;
+padding-top: 10px;
+padding-bottom: 2px;
+font-size: 145%;
+}
+h3 {
+border-bottom: 2px solid #f7f7f7;
+padding-top: 10px;
+font-size: 120%;
+}
+h4 {
+border-bottom: 1px solid #f7f7f7;
+margin-left: 8px;
+font-size: 105%;
+}
+h5, h6 {
+border-bottom: 1px solid #ccc;
+font-size: 105%;
+}
+a {
+color: #0033dd;
+text-decoration: none;
+}
+a:hover {
+color: #6666ff; }
+a:visited {
+color: #800080; }
+a:visited:hover {
+color: #BB00BB; }
+a[href^="http:"] {
+text-decoration: underline; }
+a[href^="https:"] {
+text-decoration: underline; }
+</style>
+</head>
+
+<body>
+
+
+<header id="title-block-header">
+<h1 class="title">Printing Text in Color in Markdown / Quarto</h1>
+
+</header>
+
+
+<p>The colorize package provides some simple functions for printing text in color in markdown or Quarto documents, to be rendered as HTML or LaTeX. This is useful when writing about the use of colors in graphs or tables, where you want to print their names in their actual color to give a direct impression of the color, like “red” shown in <span style="color: red;">red</span>, or “blue” shown in <span style="color: blue;">blue</span>.</p>
+<p>The following functions are provided:</p>
+<ul>
+<li><code>colorize(text, color)</code>: Print the <code>text</code> in a given <code>color</code>, as in <span style="color: red;">this text in red</span></li>
+<li><code>colorize_bg(text, color)</code>: Print the <code>text</code> with a background in <code>color</code>, as in <span style="background-color: red;">this text in red</span></li>
+<li><code>colorbox(text, color, ...)</code>: Print <code>text</code> with background in color, but where the text is given a contrasting color designed to be most legible, as in <span style="background-color: #FF0000; color: #FFFFFF; padding: 2px">this text in red</span></li>
+</ul>
+<h3 id="normal-usage">Normal usage</h3>
+<p>In text describing analysis of the <code>penguins</code> data, to match the colors used in a graph, you can simply use the functions like so</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb1"><pre class="sourceCode markdown"><code class="sourceCode markdown"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="co">#| eval: false</span></span>
+<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a><span class="st">`</span><span class="at">r colorize(&quot;Gentoo&quot;, &quot;orange&quot;)</span><span class="st">`</span> and  <span class="st">`</span><span class="at">r colorize(&quot;Adelie&quot;, &quot;purple&quot;)</span><span class="st">`</span> and  </span>
+<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="st">`</span><span class="at">r colorize(&quot;Chinstrap&quot;, &quot;darkgreen&quot;)</span><span class="st">`</span> are Penguins.</span>
+<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-6"><a href="#cb1-6" aria-hidden="true" tabindex="-1"></a>This plot has <span class="st">`</span><span class="at">r colorize(&quot;red&quot;)</span><span class="st">`</span> points, <span class="st">`</span><span class="at">r colorize(&quot;blue&quot;)</span><span class="st">`</span> points, </span>
+<span id="cb1-7"><a href="#cb1-7" aria-hidden="true" tabindex="-1"></a><span class="st">`</span><span class="at">r colorize(&quot;green&quot;)</span><span class="st">`</span> points, which are nice<span class="sc">!</span></span>
+<span id="cb1-8"><a href="#cb1-8" aria-hidden="true" tabindex="-1"></a>Other colors used <span class="cf">in</span> the plot are <span class="st">`</span><span class="at">r colorize(&quot;yellow&quot;)</span><span class="st">`</span>, <span class="st">`</span><span class="at">r colorize(&quot;pink&quot;)</span><span class="st">`</span>, </span>
+<span id="cb1-9"><a href="#cb1-9" aria-hidden="true" tabindex="-1"></a><span class="st">`</span><span class="at">r colorize(&quot;gray&quot;)</span><span class="st">`</span> and <span class="st">`</span><span class="at">r colorize(&quot;black&quot;)</span><span class="st">`</span>.</span>
+<span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>As you can see, <span class="st">`</span><span class="at">r colorize(&quot;yellow&quot;)</span><span class="st">`</span> and <span class="st">`</span><span class="at">r colorize(&quot;pink&quot;)</span><span class="st">`</span> are illegible on a white background,</span>
+<span id="cb1-12"><a href="#cb1-12" aria-hidden="true" tabindex="-1"></a>but <span class="st">`</span><span class="at">r colorbox(&quot;yellow&quot;)</span><span class="st">`</span> and <span class="st">`</span><span class="at">r colorbox(&quot;pink&quot;)</span><span class="st">`</span> work fine.</span>
+<span id="cb1-13"><a href="#cb1-13" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span></code></pre></div>
+</div>
+<p>This renders as:</p>
+<p><span style="color: orange;">Gentoo</span> and <span style="color: purple;">Adelie</span> and <span style="color: darkgreen;">Chinstrap</span> are Penguins.</p>
+<p>This plot has <span style="color: red;">red</span> points, <span style="color: blue;">blue</span> points, <span style="color: green;">green</span> points, which are nice! Other colors used in the plot are <span style="color: yellow;">yellow</span>, <span style="color: pink;">pink</span>, <span style="color: gray;">gray</span> and <span style="color: black;">black</span>.</p>
+<p>As you can see, <span style="color: yellow;">yellow</span> and <span style="color: pink;">pink</span> are illegible on a white background, but in a <code>colorbox()</code>, <span style="background-color: #FFFF00; color: #000000; padding: 2px">yellow</span> and <span style="background-color: #FFC0CB; color: #000000; padding: 2px">pink</span> work fine.</p>
+<h3 id="named-colors">Named colors</h3>
+<p><em>Idea:</em> Named colors can just be included via <code>colorbox()</code> with just their name, e.g., <code>colorbox(&quot;red&quot;)</code> for <span style="background-color: #FF0000; color: #FFFFFF; padding: 2px">red</span>.</p>
+<p><em>Examples:</em> <span style="background-color: #000000; color: #FFFFFF; padding: 2px">black</span>, <span style="background-color: #BEBEBE; color: #000000; padding: 2px">gray</span>, <span style="background-color: #FF0000; color: #FFFFFF; padding: 2px">red</span>, <span style="background-color: #FFA500; color: #000000; padding: 2px">orange</span>, <span style="background-color: #FFFF00; color: #000000; padding: 2px">yellow</span>, <span style="background-color: #00FF00; color: #000000; padding: 2px">green</span>, <span style="background-color: #0000FF; color: #FFFFFF; padding: 2px">blue</span>, <span style="background-color: #00FFFF; color: #000000; padding: 2px">cyan</span>, <span style="background-color: #FF00FF; color: #FFFFFF; padding: 2px">magenta</span>, <span style="background-color: #FFC0CB; color: #000000; padding: 2px">pink</span>, <span style="background-color: #006400; color: #FFFFFF; padding: 2px">darkgreen</span>, <span style="background-color: #A020F0; color: #FFFFFF; padding: 2px">purple</span>.</p>
+<p><code>colorize()</code> simply prints the color name in that color</p>
+<p><em>Examples</em>: <span style="color: black;">black</span>, <span style="color: gray;">gray</span>, <span style="color: red;">red</span>, <span style="color: orange;">orange</span>, <span style="color: yellow;">yellow</span>, <span style="color: green;">green</span>, <span style="color: blue;">blue</span>, <span style="color: cyan;">cyan</span>, <span style="color: magenta;">magenta</span>, <span style="color: pink;">pink</span>, <span style="color: darkgreen;">darkgreen</span>, <span style="color: purple;">purple</span>.</p>
+<h3 id="latex-color-names">LaTeX color names</h3>
+<p>You must be careful with LaTeX output. Quarto and markdown typically use the <a href="https://ctan.org/pkg/xcolor"><code>xcolor</code> package</a>. This does not define all the color names available in R or HTML and so will trigger LaTeX errors if a color name is undefined.</p>
+<p>For example, <code>darkgreen</code> is not defined there, but you can use: <code>\definecolor{darkgreen}{RGB}{1,50,32}</code> in a document to be rendered to PDF.</p>
+<!-- _Idea_: You can refer to the color of data elements used in plots -->
+<h3 id="hex-colors">Hex colors</h3>
+<p><em>Idea:</em> Hex colors can be included via <code>colorbox()</code> using two arguments, their verbal description (or text to be printed) and the precise hex color code, e.g., <code>colorbox(&quot;bluishgreen&quot;, &quot;#009E73&quot;)</code> for <span style="background-color: #009E73; color: #FFFFFF; padding: 2px">bluishgreen</span>.</p>
+<p><em>Examples:</em> The Okabe-Ito palette as provided (by default) by <code>grDevices::palette.colors(names = TRUE)</code> has following elements,</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb2"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a>oi <span class="ot">&lt;-</span> <span class="fu">palette.colors</span>(<span class="at">names =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">print</span>()</span></code></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>        black        orange       skyblue   bluishgreen        yellow 
+    &quot;#000000&quot;     &quot;#E69F00&quot;     &quot;#56B4E9&quot;     &quot;#009E73&quot;     &quot;#F0E442&quot; 
+         blue    vermillion reddishpurple          gray 
+    &quot;#0072B2&quot;     &quot;#D55E00&quot;     &quot;#CC79A7&quot;     &quot;#999999&quot; </code></pre>
+</div>
+</div>
+<p>Rendering each of these as <code>colorbox()</code>, using their names (<code>names(oi)[i]</code>) and values (<code>oi[i]</code>) gives:</p>
+<p><span style="background-color: #000000; color: #FFFFFF; padding: 2px">black</span>, <span style="background-color: #E69F00; color: #000000; padding: 2px">orange</span>, <span style="background-color: #56B4E9; color: #000000; padding: 2px">skyblue</span>, <span style="background-color: #009E73; color: #FFFFFF; padding: 2px">bluishgreen</span>, <span style="background-color: #F0E442; color: #000000; padding: 2px">yellow</span>, <span style="background-color: #0072B2; color: #FFFFFF; padding: 2px">blue</span>, <span style="background-color: #D55E00; color: #FFFFFF; padding: 2px">vermillion</span>, <span style="background-color: #CC79A7; color: #FFFFFF; padding: 2px">reddishpurple</span>, <span style="background-color: #999999; color: #FFFFFF; padding: 2px">gray</span>.</p>
+<h3 id="defining-color-variables-in-your-document">Defining color variables in your document</h3>
+<p>If you want to more easily use colorized color names in your document, in a chunk somewhere you can simply create them as variables, whichever of <code>colorize()</code>, <code>color_bg()</code> or <code>colorbox()</code> suits your needs. For example:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb4"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a>red <span class="ot">&lt;-</span> <span class="fu">colorize</span>(<span class="st">&#39;red&#39;</span>)</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>pink <span class="ot">&lt;-</span> <span class="fu">colorize</span>(<span class="st">&quot;pink&quot;</span>)</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a>blue <span class="ot">&lt;-</span> <span class="fu">colorize</span>(<span class="st">&#39;blue&#39;</span>)</span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>green <span class="ot">&lt;-</span> <span class="fu">colorize</span>(<span class="st">&quot;green&quot;</span>)</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>yellow <span class="ot">&lt;-</span> <span class="fu">colorize</span>(<span class="st">&quot;yellow&quot;</span>)</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>lightgreen <span class="ot">&lt;-</span> <span class="fu">colorize</span>(<span class="st">&quot;lightgreen&quot;</span>)</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>darkgreen <span class="ot">&lt;-</span> <span class="fu">colorize</span>(<span class="st">&quot;darkgreen&quot;</span>)</span></code></pre></div>
+</div>
+<p>Then, you can use them directly in text as <a href="https://quarto.org/docs/computations/inline-code.html">inline code</a> (r code, enclosed in backticks), giving “this line is <span style="color: red;">red</span>”, “that point is <span style="color: blue;">blue</span>”.</p>
+<p>You can also use these with <code>glue::glue()</code> more simply as “this line is {red}, this point is {blue}”, which interpolates their values into a string.</p>
+<p>I use this to create colorized text in figure captions, where, in Quarto, it is necessary to use <code>!expr</code> to have the text of the caption evaluated:</p>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb5"><pre class="sourceCode markdown"><code class="sourceCode markdown"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="in">```{r}</span></span>
+<span id="cb5-2"><a href="#cb5-2" aria-hidden="true" tabindex="-1"></a><span class="co">#| eval: false</span></span>
+<span id="cb5-3"><a href="#cb5-3" aria-hidden="true" tabindex="-1"></a><span class="co">#| label: fig-Salaries-loess</span></span>
+<span id="cb5-4"><a href="#cb5-4" aria-hidden="true" tabindex="-1"></a><span class="co">#| fig-cap: !expr glue::glue(&quot;Scatterplot of Salary vs. years since PhD, adding the loess smooth. </span></span>
+<span id="cb5-5"><a href="#cb5-5" aria-hidden="true" tabindex="-1"></a><span class="co">#|    The loess smooth curve and confidence band in {green} is nearly indistinguishable </span></span>
+<span id="cb5-6"><a href="#cb5-6" aria-hidden="true" tabindex="-1"></a><span class="co">#|    from a quadratic fit in {blue}.&quot;)</span></span>
+<span id="cb5-7"><a href="#cb5-7" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb5-8"><a href="#cb5-8" aria-hidden="true" tabindex="-1"></a>gg1 <span class="sc">+</span> </span>
+<span id="cb5-9"><a href="#cb5-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">&quot;loess&quot;</span>, <span class="at">formula =</span> <span class="st">&quot;y ~ x&quot;</span>, </span>
+<span id="cb5-10"><a href="#cb5-10" aria-hidden="true" tabindex="-1"></a>              <span class="at">color =</span> <span class="st">&quot;blue&quot;</span>, <span class="at">fill =</span> scales<span class="sc">::</span><span class="fu">muted</span>(<span class="st">&quot;blue&quot;</span>),</span>
+<span id="cb5-11"><a href="#cb5-11" aria-hidden="true" tabindex="-1"></a>              <span class="at">linewidth =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb5-12"><a href="#cb5-12" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">&quot;lm&quot;</span>, <span class="at">formula =</span> <span class="st">&quot;y ~ x&quot;</span>, <span class="at">se =</span> <span class="cn">FALSE</span>,</span>
+<span id="cb5-13"><a href="#cb5-13" aria-hidden="true" tabindex="-1"></a>              <span class="at">color =</span> <span class="st">&quot;red&quot;</span>,</span>
+<span id="cb5-14"><a href="#cb5-14" aria-hidden="true" tabindex="-1"></a>              <span class="at">linewidth =</span> <span class="dv">2</span>) <span class="sc">+</span></span>
+<span id="cb5-15"><a href="#cb5-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">geom_smooth</span>(<span class="at">method =</span> <span class="st">&quot;lm&quot;</span>, <span class="at">formula =</span> <span class="st">&quot;y ~ poly(x,2)&quot;</span>, </span>
+<span id="cb5-16"><a href="#cb5-16" aria-hidden="true" tabindex="-1"></a>              <span class="at">color =</span> <span class="st">&quot;darkgreen&quot;</span>, <span class="at">fill =</span> <span class="st">&quot;lightgreen&quot;</span>,</span>
+<span id="cb5-17"><a href="#cb5-17" aria-hidden="true" tabindex="-1"></a>              <span class="at">linewidth =</span> <span class="dv">2</span>) </span>
+<span id="cb5-18"><a href="#cb5-18" aria-hidden="true" tabindex="-1"></a><span class="in">```</span></span></code></pre></div>
+</div>
+
+
+
+
+
+</body></html>
